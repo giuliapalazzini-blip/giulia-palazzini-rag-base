@@ -1,0 +1,3 @@
+Il corso per programmatori AI del 2026 è tenuto dal professor Mario Rossi.
+La mascotte ufficiale del corso è un gatto robotico di nome "Pixel".
+L'esame finale consiste nella creazione di un sistema RAG funzionante.
